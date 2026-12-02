@@ -1,0 +1,6 @@
+{
+  "name": "Census Progress Report Generator",
+  "description": "Mobile-first HLB and Census daily progress report generator with pre-filled EB entries, auto-timestamping, and cryptographic PDF digital signatures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
