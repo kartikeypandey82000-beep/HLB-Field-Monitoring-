@@ -1,5 +1,4 @@
-export const CENSUS_LOGO_PATH =
-  '/assets/aistudio/file_0000000050a0821190ffd0b7160f3532_5edf8ddf.png';
+export const CENSUS_LOGO_PATH = `${import.meta.env.BASE_URL}assets/aistudio/file_0000000050a0821190ffd0b7160f3532_5edf8ddf.png`;
 
 let cachedLogoPromise: Promise<HTMLImageElement | null> | null = null;
 let cachedEnhancedCanvasPromise: Promise<HTMLCanvasElement | null> | null = null;
